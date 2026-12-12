@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monte a sua tabela comigo · aula ao vivo · Day Felix</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2A1F1A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232A1F1A'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='%23E4D2B2'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pinyon+Script&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cafe:#2A1F1A;--nude:#F4E6DA;--nude-c:#FAF3EC;--ouro:#B08D57;--ouro-esc:#8C6C3C;--ouro-c:#E4D2B2;--texto:#3A302A;--suave:#6E6158}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nude-c);color:var(--texto);font-family:Lato,Arial,sans-serif;font-size:17px;line-height:1.6}
+h1,h2{font-family:"Playfair Display",Georgia,serif;color:var(--cafe);line-height:1.2;margin:0 0 .6em;font-weight:600}
+h1{font-size:clamp(28px,7.4vw,42px)}
+p{margin:0 0 1em}
+strong{color:var(--cafe)}
+.faixa{background:var(--cafe);color:var(--ouro-c);text-align:center;font-size:14px;padding:10px 16px;letter-spacing:.02em}
+.faixa b{color:#fff}
+.wrap{max-width:640px;margin:0 auto;padding:36px 20px 48px}
+.filete{width:56px;height:2px;background:var(--ouro);margin:0 0 18px;border:0}
+.script{font-family:"Pinyon Script",cursive;font-weight:400;color:var(--ouro-esc);font-size:1.4em;line-height:1}
+.cartao{background:#fff;border:1px solid var(--ouro-c);border-left:4px solid var(--ouro);border-radius:12px;padding:20px 22px;margin:24px 0}
+.cartao h2{font-size:22px;margin-bottom:.4em}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{position:relative;padding:10px 0 10px 34px;border-bottom:1px solid var(--ouro-c)}
+.lista li:last-child{border-bottom:0}
+.lista li::before{content:"";position:absolute;left:4px;top:19px;width:14px;height:8px;border-left:2px solid var(--ouro-esc);border-bottom:2px solid var(--ouro-esc);transform:rotate(-45deg)}
+.preco{text-align:center;margin:28px 0 8px}
+.preco strong{display:block;font-family:"Playfair Display",Georgia,serif;font-size:40px;line-height:1.1}
+.preco span{color:var(--suave);font-size:15px}
+#hotmart-sales-funnel{margin:18px 0 8px;min-height:56px;max-width:100%;overflow:hidden}
+#hotmart-sales-funnel iframe{max-width:100%!important}
+.aviso{font-size:13px;color:var(--suave);text-align:center;margin-top:28px}
+footer{background:var(--cafe);color:var(--ouro-c);padding:22px 20px 30px;text-align:center;font-size:14px}
+</style>
+</head>
+<body>
+<div class="faixa"><b>Sua compra do livro deu certo.</b> Antes de sair, olha este convite.</div>
+
+<main class="wrap">
+  <hr class="filete">
+  <h1>Espera! Quer montar a sua tabela <span class="script">comigo</span>, ao vivo?</h1>
+  <p>Você acabou de garantir o livro. Agora eu te convido para fazer a conta junto comigo.</p>
+  <p>Na aula ao vivo <strong>"Monte a sua tabela comigo"</strong>, eu abro a planilha e faço a conta passo a passo, do custo de cada cliente até o seu preço mínimo. Você traz os seus números, preenche junto e tira as suas dúvidas na hora.</p>
+
+  <div class="cartao">
+    <h2>Você leva</h2>
+    <ul class="lista">
+      <li>A aula ao vivo pelo Google Meet, com cerca de 55 minutos</li>
+      <li>A gravação da aula, para rever quando quiser</li>
+      <li>O grupo do WhatsApp da aula, onde chegam a data, o horário e o link</li>
+    </ul>
+  </div>
+
+  <p><strong>Quando é a aula?</strong> A data e o horário serão definidos e avisados em breve, no grupo do WhatsApp. Não pode no dia? A gravação fica com você.</p>
+
+  <div class="preco">
+    <span>Tudo isso por</span>
+    <strong>R$ 97</strong>
+  </div>
+
+  <!-- Botões de um clique da Hotmart (funil de vendas). Os textos dos botões
+       ("Sim, quero montar a minha tabela ao vivo" / "Não, obrigada. Vou fazer a conta sozinha")
+       são configurados no funil, dentro da Hotmart. Conferir este código com o que a Hotmart
+       mostrar ao criar o funil e trocar se for diferente. -->
+  <div id="hotmart-sales-funnel"></div>
+
+  <p class="aviso">Os resultados dependem do trabalho de cada uma. Não há promessa de ganho.</p>
+</main>
+
+<footer>Day Felix · maquiadora desde 2008</footer>
+
+<script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+<script>
+  try { checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel'); } catch (e) {}
+</script>
+</body>
+</html>
